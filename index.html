@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Srinath Portfolio | Web Developer</title>
+    <!-- Linking External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loader-overlay" id="loaderOverlay">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <h1>Every project changes the world.</h1>
+            <p>Let me show you mine.</p>
+            <div class="loader-dots"><span>.</span><span>.</span><span>.</span></div>
+            <div class="loader-progress">
+                <div class="loader-progress-bar"></div>
+            </div>
+            <div class="loader-percentage">0%</div>
+        </div>
+    </div>
+
+    <div class="top-strip">
+        <div class="top-strip-inner">
+            <div class="top-strip-left">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+                    <span class="toggle-icon">🌙</span>
+                </button>
+            </div>
+            <nav class="top-strip-links" aria-label="Primary navigation">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Project</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="animate-section">
+        <div class="about-content">
+            <h1>Hi, I'm <span>Srinath K</span></h1>
+            <h2>Web Developer</h2>
+            <p>I am a Web Developer with skills in <span class="highlight-html">HTML</span>, <span class="highlight-css">CSS</span>, <span class="highlight-js">JavaScript</span>, and responsive web design. I enjoy creating user-friendly and visually appealing websites that deliver smooth experiences across devices.</p>
+            <div class="about-social-links">
+                <a class="social-link" href="https://github.com/srinath678-k" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.207 11.387.6.113.793-.262.793-.583 0-.287-.01-1.04-.015-2.04-3.338.725-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.835 2.807 1.305 3.492.998.108-.775.418-1.305.762-1.605-2.665-.303-5.466-1.335-5.466-5.933 0-1.31.468-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.323 3.301 1.23a11.5 11.5 0 0 1 3.003-.404c1.02.005 2.043.138 3.003.404 2.292-1.553 3.297-1.23 3.297-1.23.653 1.653.241 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.803 5.625-5.475 5.922.43.37.823 1.102.823 2.222 0 1.604-.014 2.896-.014 3.286 0 .32.192.698.8.58C20.565 21.796 24 17.298 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+                <a class="social-link" href="https://www.linkedin.com/in/sri-nath-ab973b342?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.22 24H4.8V7.91H.22V24zM8.98 7.91h4.3V10h.06c.6-1.13 2.07-2.33 4.26-2.33 4.56 0 5.4 3 5.4 6.89V24h-4.6v-7.55c0-1.8-.04-4.12-2.5-4.12-2.5 0-2.88 1.95-2.88 3.98V24H8.98V7.91z"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- Skills Section -->
+    <section id="skills" class="animate-section">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card reveal">
+                <h3>HTML & CSS</h3>
+                <div class="skill-stars">★★★★★</div>
+                <div class="skill-progress">
+                    <span class="skill-bar" data-progress="95"></span>
+                </div>
+                <p>Building responsive and user-friendly web pages using HTML and CSS.</p>
+            </div>
+            <div class="skill-card reveal">
+                <h3>JavaScript</h3>
+                <div class="skill-stars">★★★☆☆</div>
+                <div class="skill-progress">
+                    <span class="skill-bar" data-progress="75"></span>
+                </div>
+                <p>Creating interactive website features and improving user experience.</p>
+            </div>
+            <div class="skill-card reveal">
+                <h3>Java</h3>
+                <div class="skill-stars">★★★☆☆</div>
+                <div class="skill-progress">
+                    <span class="skill-bar" data-progress="70"></span>
+                </div>
+                <p>Basic knowledge of Java programming and object-oriented concepts.</p>
+            </div>
+            <div class="skill-card reveal">
+                <h3>Git & GitHub</h3>
+                <div class="skill-stars">★★★★☆</div>
+                <div class="skill-progress">
+                    <span class="skill-bar" data-progress="85"></span>
+                </div>
+                <p>Managing projects, tracking changes, and sharing code using GitHub.</p>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- Project Section -->
+    <section id="projects" class="animate-section">
+        <h2 class="section-title">Featured Project</h2>
+        <div class="project-card reveal">
+            <h3>Restaurant Project</h3>
+            <p>A responsive restaurant website project showcasing menu design, layout structure, and user-friendly navigation.</p>
+            <a href="https://srinath678-k.github.io/restaurant-project/" target="_blank" rel="noopener" class="btn">View Project</a>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- Education Section -->
+    <section id="education" class="animate-section">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline">
+            <div class="education-item reveal">
+                <div class="item-icon">🎓</div>
+                <div class="item-text">
+                    <h3>Bachelor of Computer Applications (BCA)</h3>
+                    <div class="school">University of Madras, Chennai</div>
+                    <div class="duration">Graduated: 2026</div>
+                    <p>Completed a BCA degree with a strong foundation in software development, databases, and web programming.</p>
+                </div>
+            </div>
+            <div class="section-subheading reveal">
+                <span class="sub-symbol">✓</span>
+                <h3>Certification</h3>
+            </div>
+            <div class="education-item reveal">
+                <div class="item-icon">📜</div>
+                <div class="item-text">
+                    <h3>Java Programming</h3>
+                    <div class="school">NU TECH COMPUTER EDUCATION</div>
+                    <div class="duration">04 Aug 2025 - 02 Nov 2025</div>
+                    <p>Earned a Java programming certification with practical training, exercises, and project experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- Contact Section -->
+    <section id="contact" class="animate-section">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-grid">
+            <div class="contact-details">
+                <div class="contact-card reveal">
+                    <h3>Get in Touch</h3>
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <a href="mailto:ksrinath14307@gmail.com">Email: ksrinath14307@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <a href="tel:+919363652735">Phone: +91 93636 52735</a>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-container reveal">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="your.email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Let's build something great together!" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-contact">
+            <p>Ready to collaborate? Reach out below.</p>
+            <a href="#contact" class="btn footer-btn">Contact Me</a>
+        </div>
+        <p>&copy; 2026 Srinath. All rights reserved.</p>
+    </footer>
+
+    <!-- Linking External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
